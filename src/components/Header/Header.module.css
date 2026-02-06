@@ -1,0 +1,128 @@
+.header {
+  max-width: 364px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 45px 30px;
+  background-color: var(--header-color);
+}
+
+.titleContainer {
+  position: relative;
+  width: 303px;
+  text-align: center;
+
+  h1 {
+    font-size: 35px;
+    color: var(--text-color);
+    font-family: "Montserrat";
+  }
+}
+
+.titleContainer::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 4px;
+  top: 70px;
+  left: 0;
+  background-color: #20283e;
+}
+
+.controlsContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.inputContainer {
+  width: 290px;
+  padding: 0 12px;
+  height: 60px;
+  background-color: #000;
+  color: #5c5c5c;
+  border: 1px solid #1f1f1f;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  border-radius: 8px;
+
+  label {
+    transform: translateY(3px);
+  }
+
+  input {
+    background: none;
+    border: none;
+    outline: none;
+    color: var(--text-color);
+    font-size: 15px;
+  }
+
+  input::placeholder {
+    font-family: "Poppins";
+    font-size: 15px;
+  }
+}
+
+.controlElement {
+  display: flex;
+  padding: 0 12px;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 16px;
+  height: 44px;
+  color: var(--text-color);
+  font-size: 15px;
+  background-color: transparent;
+}
+
+.controlElement:hover,
+.controlElement:focus,
+.controlElement:focus-visible {
+  background-color: #1f1f1f;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.myLists {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 16px;
+  width: 264px;
+
+  button {
+    padding: 12px 0;
+    width: 100%;
+    margin: 8px 0 0 ;
+    background-color: #FFAC33;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    cursor: pointer;
+  }
+}
+
+.myListsTitle {
+  color: #9a9a9a;
+  font-size: 13px;
+  padding: 0 0 18px 0;
+  width: 100%;
+  text-align: center;
+}
+
+.list {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 18px;
+  font-size: 15px;
+  color: var(--text-color);
+}
+
